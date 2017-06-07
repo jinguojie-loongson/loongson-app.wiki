@@ -1,0 +1,62 @@
+# 在Fedora21上搭建Web网站 #
+
+## 版本要求 ## 
+
+龙芯Fedora21，2017.4.30以后都可以
+
+http://www.loongnix.org/index.php/Loongnix
+
+## 下载代码 ##
+
+https://github.com/jinguojie-loongson/loongson-app
+
+使用“clone or download”按钮，下载代码，解压缩
+
+假设得到目录名称是loongson-app.git。
+
+## HTTP服务 ##
+
+以管理员身份执行：
+
+```
+# cp -rf loongson-app.git /var/www/html/app
+# service httpd start
+```
+
+
+## 数据库 ##
+
+以管理员身份执行：
+
+```
+# yum install -y mysql-server
+```
+
+编译[/etc/my.cnf]文件，增加两处：
+
+```
+[mysqld]
+character_set_server=utf8
+init_connect='SET NAMES utf8'
+[client]
+default_character_set=utf8
+```
+
+重启数据库服务：
+
+```
+# service mysqld restart
+```
+
+导入数据：
+
+```
+# mysql -u root
+MariaDB [(none)]> source <loongson-app.git的完整路径>/sql/sql.txt
+```
+
+# 测 试 # 
+
+启动浏览器，访问 http://localhost/app
+
+应该能够看到网站界面。
