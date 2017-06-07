@@ -1,7 +1,0 @@
-Welcome to the loongson-app wiki!
-
-* 代码的使用：
-
-[[在Fedora21上搭建Web网站 | installation-on-f21-server]]
-
-[[在Fedora21上安装客户端 | installation-on-f21-client]]
