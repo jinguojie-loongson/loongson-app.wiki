@@ -1,6 +1,9 @@
 Welcome to the loongson-app wiki!
 
-![](https://github.com/jinguojie-loongson/loongson-app/blob/master/doc/screenshot1.png)
+![主页面](https://github.com/jinguojie-loongson/loongson-app/blob/master/doc/screenshot1.png)
+
+
+![应用程序安装页面](https://github.com/jinguojie-loongson/loongson-app/blob/master/doc/screenshot2.png)
 
 # 简 介
 
