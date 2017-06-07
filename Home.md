@@ -1,5 +1,7 @@
 Welcome to the loongson-app wiki!
 
+![](https://github.com/jinguojie-loongson/loongson-app/blob/master/doc/screenshot1.png)
+
 # 简 介
 
 龙芯应用公社是一套完整的平台，包含前端和后端。
