@@ -52,7 +52,7 @@ default_character_set=utf8
 
 ```
 # mysql -u root
-MariaDB [(none)]> source <loongson-app.git的完整路径>/sql/sql.txt
+MariaDB [(none)]> source <loongson-app.git的完整路径>/sql/sql.txt ;
 ```
 
 # 测 试 # 
