@@ -12,14 +12,14 @@ https://github.com/jinguojie-loongson/loongson-app
 
 使用“clone or download”按钮，下载代码，解压缩
 
-假设得到目录名称是loongson-app.git。
+假设得到目录名称是loongson-app。
 
 ## HTTP服务 ##
 
 以管理员身份执行：
 
 ```
-# cp -rf loongson-app.git /var/www/html/app
+# cp -rf loongson-app /var/www/html/app
 # service httpd start
 ```
 
@@ -33,6 +33,8 @@ https://github.com/jinguojie-loongson/loongson-app
 ```
 
 编译[/etc/my.cnf]文件，增加两处：
+
+注意：[mysqld]在原来文件中已经有这个标签，只需要添加下面的两行。[client]标签原来没有，需要连同标签一起添加。
 
 ```
 [mysqld]
@@ -52,7 +54,7 @@ default_character_set=utf8
 
 ```
 # mysql -u root
-MariaDB [(none)]> source <loongson-app.git的完整路径>/sql/sql.txt ;
+MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
 ```
 
 # 测 试 # 
