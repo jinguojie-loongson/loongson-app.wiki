@@ -25,3 +25,10 @@ Welcome to the loongson-app wiki!
 [[在Fedora21上搭建Web网站 | installation-on-f21-server]]
 
 [[在Fedora21上安装客户端 | installation-on-f21-client]]
+
+
+---
+
+# FAQ
+
+[[关于安装源代码的一些常见问题 | faq-installation]]
