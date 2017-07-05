@@ -81,3 +81,10 @@ MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
 
 参考：
 http://blog.csdn.net/pennyliang/article/details/7342042
+
+* 上传文件大小限制
+
+[/etc/php.ini]
+
+upload_max_filesize = 500M
+post_max_size = 800M
