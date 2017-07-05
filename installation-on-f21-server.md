@@ -62,3 +62,22 @@ MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
 启动浏览器，访问 http://localhost/app
 
 应该能够看到网站界面。
+
+# 常见问题 # 
+
+* X86 CentOS上，发送邮件不成功（错误信息Error number:13，Error message:Permission denied）
+
+排除网络问题之外，需要关闭防火墙：
+
+```
+# /etc/init.d/iptables stop
+```
+
+另外还有停掉selinux：
+
+```
+# setsebool -P httpd_can_network_connect 1
+```
+
+参考：
+http://blog.csdn.net/pennyliang/article/details/7342042
