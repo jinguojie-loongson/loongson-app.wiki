@@ -90,3 +90,13 @@ http://blog.csdn.net/pennyliang/article/details/7342042
 upload_max_filesize = 500M
 post_max_size = 800M
 ```
+
+* X86 CentOS上，注册用户时出现“date(): It is not safe to rely on the system's timezone settings”
+
+解决：（参考 http://www.2cto.com/os/201210/158970.html）
+
+[/etc/php.ini]
+
+```
+date.timezone = "Asia/Shanghai"
+```
