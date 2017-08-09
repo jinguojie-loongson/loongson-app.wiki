@@ -57,7 +57,7 @@ default_character_set=utf8
 MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
 ```
 
-导配置业务文件目录：
+配置业务文件目录：
 
 ```
 1、在服务器上创建业务文件目录，推荐使用“/opt/data”
