@@ -69,6 +69,7 @@ MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
   将其中的 $app_data_url 的值改为 /opt/data
 ```
 配置SMTP电子邮件
+```
 1、打开配置文件_config.inc
   vi /var/www/html/app/php/_config.inc
 2、配置参数值
@@ -77,7 +78,7 @@ MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
   $smtpusermail = "";//SMTP服务器的用户邮箱  （邮箱的用户账号）
   $smtpuser = "";//SMTP服务器的用户帐号 （邮箱的用户账号）
   $smtppass = "";//SMTP服务器的用户密码 （邮箱的密码）
-
+```
 # 测 试 # 
 
 启动浏览器，访问 http://localhost/app
