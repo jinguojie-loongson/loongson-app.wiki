@@ -57,6 +57,18 @@ default_character_set=utf8
 MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
 ```
 
+导配置业务文件目录：
+
+```
+1、在服务器上创建业务文件目录，推荐使用“/opt/data”
+  cp -rf /var/www/html/app/data /opt/data
+2、加上必要的权限设置
+  chmod 777 /opt/data -R
+3、修改配置文件
+  vi /var/www/html/app/php/_config.inc
+  将其中的 $app_data_url 的值改为 /opt/data
+```
+
 # 测 试 # 
 
 启动浏览器，访问 http://localhost/app
