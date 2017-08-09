@@ -73,9 +73,9 @@ MariaDB [(none)]> source <loongson-app的完整路径>/sql/sql.txt ;
 1、打开配置文件_config.inc
   vi /var/www/html/app/php/_config.inc
 2、配置参数值
-  $smtpserver = "";//SMTP服务器 例：mail.loongson.cn、smtp.qq.com （根据邮箱的类型配置SMTP服务器）
+  $smtpserver = "";//SMTP服务器 例：mail.loongson.cn、smtp.qq.com (根据邮箱的类型配置SMTP服务器）
   $smtpserverport = 25;//SMTP服务器端口
-  $smtpusermail = "";//SMTP服务器的用户邮箱  （邮箱的用户账号）
+  $smtpusermail = "";//SMTP服务器的用户邮箱 (邮箱的用户账号）
   $smtpuser = "";//SMTP服务器的用户帐号 （邮箱的用户账号）
   $smtppass = "";//SMTP服务器的用户密码 （邮箱的密码）
 ```
